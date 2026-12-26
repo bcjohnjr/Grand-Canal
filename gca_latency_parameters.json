@@ -1,0 +1,119 @@
+{
+ "_about": "Latency and content-delivery screen (gca_latency.py). Propagation floors plus common, equal overheads; not measured service performance.",
+ "campus_lat_lon": {
+  "v": [
+   48.62,
+   2.78
+  ],
+  "src": "screening coordinate for Fouju, Seine-et-Marne (Campus IA site, ~45 km south-east of Paris)"
+ },
+ "users": {
+  "v": {
+   "Paris, FR": [
+    48.857,
+    2.352
+   ],
+   "Strasbourg, FR": [
+    48.573,
+    7.752
+   ],
+   "Lyon, FR": [
+    45.764,
+    4.836
+   ],
+   "Frankfurt, DE": [
+    50.11,
+    8.682
+   ],
+   "Zurich, CH": [
+    47.377,
+    8.541
+   ],
+   "Brussels, BE": [
+    50.85,
+    4.352
+   ],
+   "Milan, IT": [
+    45.464,
+    9.19
+   ],
+   "Mulhouse, FR": [
+    47.75,
+    7.336
+   ],
+   "Colmar, FR": [
+    48.079,
+    7.358
+   ]
+  },
+  "src": "city-centre coordinates"
+ },
+ "route_factor": {
+  "v": 1.5,
+  "src": "author assumption: terrestrial fibre route length / great-circle distance"
+ },
+ "smf_us_per_km": {
+  "v": 4.9,
+  "src": "solid-core single-mode fibre (n ~1.47)"
+ },
+ "hcf_us_per_km": {
+  "v": 3.333,
+  "src": "hollow-core fibre: ~47% faster propagation than single-mode fibre (Microsoft Azure DNANF)"
+ },
+ "hcf_reach_km": {
+  "v": 200,
+  "asm": "GCA builds hollow-core links within this route distance of its nodes (own backbone and regional access to Upper Rhine metros); beyond it, traffic rides public single-mode fibre"
+ },
+ "orbit_altitude_km": {
+  "v": 550,
+  "src": "central orbital altitude used in the latency screen (500-1,002 km range)"
+ },
+ "slant_factor": {
+  "v": 1.4,
+  "src": "author assumption: mean slant range / altitude for user-terminal links above ~40 degrees elevation"
+ },
+ "orbital_isl_round_trip_km": {
+  "v": 1000,
+  "src": "screen: optical path to a compute satellite not directly overhead (0-5,000 km range)"
+ },
+ "c_km_per_ms": {
+  "v": 299.792458,
+  "src": "speed of light in vacuum"
+ },
+ "common_overhead_ms": {
+  "v": 5.0,
+  "src": "author assumption: access network, switching and queueing per request, applied equally to all architectures"
+ },
+ "prompt_tokens": {
+  "v": 2000,
+  "src": "illustrative chat prompt"
+ },
+ "prefill_tokens_per_s": {
+  "v": 10000,
+  "src": "author assumption; identical hardware and model in all architectures"
+ },
+ "output_tokens": {
+  "v": 500,
+  "src": "illustrative response"
+ },
+ "decode_tokens_per_s": {
+  "v": 60,
+  "src": "author assumption: per-user streaming rate; identical in all architectures"
+ },
+ "agent_calls": {
+  "v": 50,
+  "src": "illustrative agentic task of sequential model calls"
+ },
+ "orbital_isl_round_trip_km_far": {
+  "v": 5000,
+  "src": "screen upper case: compute satellite far from the user, e.g. a dawn-dusk orbit serving a midday user"
+ },
+ "gateway_route_km": {
+  "v": 200,
+  "src": "author assumption: terrestrial fibre route from a user on the ordinary Internet to the nearest satellite ground gateway"
+ },
+ "orbital_access_note": {
+  "v": "Direct terminal: user dish -> satellite -> optical path -> compute satellite and back (2 ground-space legs). Gateway: terrestrial fibre to a gateway, then the same space path. Orbital rows are the same for every city because the geometry is assumed, not because service is measured.",
+  "asm": "author assumption"
+ }
+}

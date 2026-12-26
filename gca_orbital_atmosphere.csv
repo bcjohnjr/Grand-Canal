@@ -1,0 +1,4 @@
+scenario,life_y,satellites,mass_t,launches_y,launches_initial,retired_mass_t_y,alumina_screen_t_y,launch_direct_co2_t,launch_upstream_tco2e,launch_lox_tco2e,launch_rocket_pad_tco2e,direct_reentry_co2_t_y,unquantified
+optimistic,4,799,2813.8622404607167,3.75,15,703.4655601151792,127.56175490088582,2200.0,400.0,50.6,300,128.96868602111618,"BC, high-altitude H2O, NOx, metal aerosols, ozone and debris; no GWP assigned"
+central,4,1417,4990.29135761306,8.5,34,1247.572839403265,226.2265415451254,3514.5,639.0,50.6,300,228.72168722393192,"BC, high-altitude H2O, NOx, metal aerosols, ozone and debris; no GWP assigned"
+stress,4,2307,12154.418345797832,32.25,129,3038.604586449458,551.000298342835,8250.0,1500.0,50.6,300,557.077507515734,"BC, high-altitude H2O, NOx, metal aerosols, ozone and debris; no GWP assigned"

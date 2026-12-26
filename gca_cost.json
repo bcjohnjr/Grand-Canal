@@ -1,0 +1,233 @@
+{
+  "rows": [
+    {
+      "platform": "GCA",
+      "scenario": "bundled net",
+      "life_y": 4,
+      "annual_tokens": 1988542392434640.2,
+      "gpu_refresh_usd_y": 1353276482.116624,
+      "spacecraft_refresh_usd_y": 0,
+      "launch_usd_y": 0,
+      "maintenance_usd_y": 137515000.0,
+      "network_usd_y": 8250900,
+      "other_cost_usd_y": 585318739.7147006,
+      "retirement_usd_y": 0,
+      "revenue_offset_usd_y": 117829348.4339794,
+      "annual_cost_usd": 1966531773.397345,
+      "gross_usd_per_trillion": 1048185.4094542939,
+      "net_usd_per_trillion": 988931.2799560955,
+      "refresh_usd_per_trillion": 680536.9034450211,
+      "premium_pct": 7.038010879664314,
+      "premium_usd_per_trillion": 65024.64919117512,
+      "price_20pct_margin_usd_per_trillion": 1236164.0999451193
+    },
+    {
+      "platform": "Campus IA",
+      "scenario": "matched",
+      "life_y": 4,
+      "annual_tokens": 1980580260733200.2,
+      "gpu_refresh_usd_y": 1353276482.116624,
+      "spacecraft_refresh_usd_y": 0,
+      "launch_usd_y": 0,
+      "maintenance_usd_y": 137515000.0,
+      "network_usd_y": 8250900,
+      "other_cost_usd_y": 330828853.5368947,
+      "retirement_usd_y": 0,
+      "revenue_offset_usd_y": 0,
+      "annual_cost_usd": 1829871235.6535187,
+      "gross_usd_per_trillion": 923906.6307649204,
+      "net_usd_per_trillion": 923906.6307649204,
+      "refresh_usd_per_trillion": 683272.7301925388,
+      "premium_pct": 0.0,
+      "premium_usd_per_trillion": 0.0,
+      "price_20pct_margin_usd_per_trillion": 1154883.2884561503
+    },
+    {
+      "platform": "Starmind",
+      "scenario": "optimistic",
+      "life_y": 4,
+      "annual_tokens": 1989903307788552.5,
+      "gpu_refresh_usd_y": 943549060.8685738,
+      "spacecraft_refresh_usd_y": 471774530.4342869,
+      "launch_usd_y": 41536562.49061718,
+      "maintenance_usd_y": 143820000.0,
+      "network_usd_y": 39950000,
+      "other_cost_usd_y": 0,
+      "retirement_usd_y": 9987500.0,
+      "revenue_offset_usd_y": 0,
+      "annual_cost_usd": 1650617653.7934778,
+      "gross_usd_per_trillion": 829496.4118773518,
+      "net_usd_per_trillion": 829496.4118773518,
+      "refresh_usd_per_trillion": 474168.29610538826,
+      "satellites": 799,
+      "launch_parity_usd_kg": 276.14679163189334,
+      "premium_pct": -10.218588734383749,
+      "premium_usd_per_trillion": -94410.21888756857,
+      "price_20pct_margin_usd_per_trillion": 1036870.5148466898
+    },
+    {
+      "platform": "Starmind",
+      "scenario": "central",
+      "life_y": 4,
+      "annual_tokens": 1988827348078905.5,
+      "gpu_refresh_usd_y": 1673352965.2700489,
+      "spacecraft_refresh_usd_y": 836676482.6350244,
+      "launch_usd_y": 736637159.5645125,
+      "maintenance_usd_y": 255060000.0,
+      "network_usd_y": 70850000,
+      "other_cost_usd_y": 0,
+      "retirement_usd_y": 35425000.0,
+      "revenue_offset_usd_y": 0,
+      "annual_cost_usd": 3608001607.469586,
+      "gross_usd_per_trillion": 1814135.1540417578,
+      "net_usd_per_trillion": 1814135.1540417578,
+      "refresh_usd_per_trillion": 841376.6870645725,
+      "satellites": 1417,
+      "launch_parity_usd_kg": -701.7523214411074,
+      "premium_pct": 96.3548148301306,
+      "premium_usd_per_trillion": 890228.5232768374,
+      "price_20pct_margin_usd_per_trillion": 2267668.9425521973
+    },
+    {
+      "platform": "Starmind",
+      "scenario": "stress",
+      "life_y": 4,
+      "annual_tokens": 1988887322897960.8,
+      "gpu_refresh_usd_y": 2724365060.6055064,
+      "spacecraft_refresh_usd_y": 1362182530.3027532,
+      "launch_usd_y": 5382489056.123894,
+      "maintenance_usd_y": 415260000.0,
+      "network_usd_y": 115350000,
+      "other_cost_usd_y": 0,
+      "retirement_usd_y": 144187500.0,
+      "revenue_offset_usd_y": 0,
+      "annual_cost_usd": 10143834147.032154,
+      "gross_usd_per_trillion": 5100255.821557459,
+      "net_usd_per_trillion": 5100255.821557459,
+      "refresh_usd_per_trillion": 1369793.5671066064,
+      "satellites": 2307,
+      "launch_parity_usd_kg": -814.8085973659369,
+      "premium_pct": 452.0315204724592,
+      "premium_usd_per_trillion": 4176349.190792539,
+      "price_20pct_margin_usd_per_trillion": 6375319.776946824
+    }
+  ],
+  "carbon_cost": {
+    "gca_noncompute_net_usd_y": 467489391.2807212,
+    "campus_noncompute_usd_y": 330828853.5368947,
+    "extra_usd_y": 136660537.7438265,
+    "gap_t_y": 100248.70693251358,
+    "usd_per_t": 1363.2149673095037,
+    "usd_per_t_exports_not_allocated": 1505.1985028704185,
+    "note": "extra non-server cost net of sales (network minus campus at equal IT) divided by the gap between the campus inventory and the network consequential balance; charges all extra cost to carbon, so it overstates the carbon cost"
+  },
+  "existing_noncompute_sales": {
+    "surplus electricity sales": 18788310.706557594,
+    "market greenhouse produce": 52800000.000000015,
+    "market seafood": 44000000.00000001,
+    "dried Asparagopsis to farmers (subsidised price)": 1128397.5000000002,
+    "heat sold to food processors and mills": 0.0,
+    "discounted farm drying fees": 1112640.2274217904
+  },
+  "annual_gross_gca_program_usd": 585318739.7147006,
+  "salmon": [
+    {
+      "share": 0,
+      "incremental_net_margin_usd_per_raw_kg": -2,
+      "incremental_usd_y": -0.0,
+      "net_usd_per_trillion": 988931.2799560955
+    },
+    {
+      "share": 0,
+      "incremental_net_margin_usd_per_raw_kg": 0,
+      "incremental_usd_y": 0.0,
+      "net_usd_per_trillion": 988931.2799560955
+    },
+    {
+      "share": 0,
+      "incremental_net_margin_usd_per_raw_kg": 2,
+      "incremental_usd_y": 0.0,
+      "net_usd_per_trillion": 988931.2799560955
+    },
+    {
+      "share": 0,
+      "incremental_net_margin_usd_per_raw_kg": 5,
+      "incremental_usd_y": 0.0,
+      "net_usd_per_trillion": 988931.2799560955
+    },
+    {
+      "share": 0.25,
+      "incremental_net_margin_usd_per_raw_kg": -2,
+      "incremental_usd_y": -2200000.0000000005,
+      "net_usd_per_trillion": 990037.6179493763
+    },
+    {
+      "share": 0.25,
+      "incremental_net_margin_usd_per_raw_kg": 0,
+      "incremental_usd_y": 0.0,
+      "net_usd_per_trillion": 988931.2799560955
+    },
+    {
+      "share": 0.25,
+      "incremental_net_margin_usd_per_raw_kg": 2,
+      "incremental_usd_y": 2200000.0000000005,
+      "net_usd_per_trillion": 987824.9419628147
+    },
+    {
+      "share": 0.25,
+      "incremental_net_margin_usd_per_raw_kg": 5,
+      "incremental_usd_y": 5500000.000000001,
+      "net_usd_per_trillion": 986165.4349728934
+    },
+    {
+      "share": 0.5,
+      "incremental_net_margin_usd_per_raw_kg": -2,
+      "incremental_usd_y": -4400000.000000001,
+      "net_usd_per_trillion": 991143.9559426572
+    },
+    {
+      "share": 0.5,
+      "incremental_net_margin_usd_per_raw_kg": 0,
+      "incremental_usd_y": 0.0,
+      "net_usd_per_trillion": 988931.2799560955
+    },
+    {
+      "share": 0.5,
+      "incremental_net_margin_usd_per_raw_kg": 2,
+      "incremental_usd_y": 4400000.000000001,
+      "net_usd_per_trillion": 986718.6039695338
+    },
+    {
+      "share": 0.5,
+      "incremental_net_margin_usd_per_raw_kg": 5,
+      "incremental_usd_y": 11000000.000000002,
+      "net_usd_per_trillion": 983399.5899896914
+    },
+    {
+      "share": 1,
+      "incremental_net_margin_usd_per_raw_kg": -2,
+      "incremental_usd_y": -8800000.000000002,
+      "net_usd_per_trillion": 993356.6319292188
+    },
+    {
+      "share": 1,
+      "incremental_net_margin_usd_per_raw_kg": 0,
+      "incremental_usd_y": 0.0,
+      "net_usd_per_trillion": 988931.2799560955
+    },
+    {
+      "share": 1,
+      "incremental_net_margin_usd_per_raw_kg": 2,
+      "incremental_usd_y": 8800000.000000002,
+      "net_usd_per_trillion": 984505.9279829722
+    },
+    {
+      "share": 1,
+      "incremental_net_margin_usd_per_raw_kg": 5,
+      "incremental_usd_y": 22000000.000000004,
+      "net_usd_per_trillion": 977867.9000232872
+    }
+  ],
+  "crf": 0.2952281166672634,
+  "notes": "Existing sales counted once; no speculative salmon or branding revenue in base. Headline carbon and cost cases both use four years. Deorbit service fees are assumptions, not vendor quotes."
+}

@@ -1,0 +1,439 @@
+{
+  "assumption_note": "Prospective screening scenarios, not SpaceX or Campus IA prices or measured performance. USD, constant 2026 scenario dollars.",
+  "comparison": [
+    {
+      "platform": "Digital Gardens",
+      "scenario": "central",
+      "installed_gpus": 82509,
+      "availability": 0.999,
+      "mean_live_fraction": 1,
+      "relative_throughput": 1,
+      "paid_equiv_gpu_h": 552372886.7874,
+      "annual_cost_usd": 1966531773.397345,
+      "usd_per_gpu_h": 3.560152607841944,
+      "partial_carbon_mt": 0.07485882007011853,
+      "kg_per_gpu_h": 0.13552225654212924,
+      "launch_carbon_mt": 0,
+      "premium_vs_campus_pct": 7.611036097398971,
+      "matched_carbon_mt": 0.07485882007011853,
+      "price_20pct_margin_usd_per_gpu_h": 4.45019075980243
+    },
+    {
+      "platform": "Campus IA",
+      "scenario": "central",
+      "installed_gpus": 82509,
+      "availability": 0.995,
+      "mean_live_fraction": 1,
+      "relative_throughput": 1,
+      "paid_equiv_gpu_h": 550161183.5370001,
+      "annual_cost_usd": 1820127231.6808436,
+      "usd_per_gpu_h": 3.308352690350126,
+      "partial_carbon_mt": 0.07905495485984956,
+      "kg_per_gpu_h": 0.14369417040948484,
+      "launch_carbon_mt": 0,
+      "premium_vs_campus_pct": 0.0,
+      "matched_carbon_mt": 0.07937276372360773,
+      "price_20pct_margin_usd_per_gpu_h": 4.135440862937657
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "optimistic",
+      "installed_gpus": 57528,
+      "availability": 0.995,
+      "mean_live_fraction": 0.9606613457776396,
+      "relative_throughput": 1.5,
+      "paid_equiv_gpu_h": 552750918.8301535,
+      "annual_cost_usd": 1640630153.793478,
+      "usd_per_gpu_h": 2.968118365620669,
+      "partial_carbon_mt": 0.03465098340172769,
+      "kg_per_gpu_h": 0.06268824206581748,
+      "launch_carbon_mt": 0.0133125,
+      "premium_vs_campus_pct": -10.284100776856707,
+      "matched_carbon_mt": 0.03462728523752293,
+      "price_20pct_margin_usd_per_gpu_h": 3.710147957025836
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "central",
+      "installed_gpus": 102024,
+      "availability": 0.97,
+      "mean_live_fraction": 0.8330191017652092,
+      "relative_throughput": 1,
+      "paid_equiv_gpu_h": 552452041.1330293,
+      "annual_cost_usd": 3572576607.469586,
+      "usd_per_gpu_h": 6.46676334137992,
+      "partial_carbon_mt": 0.06801809259104898,
+      "kg_per_gpu_h": 0.12312035711108966,
+      "launch_carbon_mt": 0.030175,
+      "premium_vs_campus_pct": 95.46777344030804,
+      "matched_carbon_mt": 0.06800834707974818,
+      "price_20pct_margin_usd_per_gpu_h": 8.0834541767249
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "stress",
+      "installed_gpus": 166104,
+      "availability": 0.9,
+      "mean_live_fraction": 0.735289346719676,
+      "relative_throughput": 0.75,
+      "paid_equiv_gpu_h": 552468700.8049891,
+      "annual_cost_usd": 9999646647.032154,
+      "usd_per_gpu_h": 18.09993332194549,
+      "partial_carbon_mt": 0.19121106879674188,
+      "kg_per_gpu_h": 0.3461029892157379,
+      "launch_carbon_mt": 0.1144875,
+      "premium_vs_campus_pct": 447.09805803775885,
+      "matched_carbon_mt": 0.1911779072788455,
+      "price_20pct_margin_usd_per_gpu_h": 22.62491665243186
+    }
+  ],
+  "orbital": {
+    "optimistic": {
+      "heat_kw": 192.50000000000003,
+      "solar_m2": 905.8823529411766,
+      "battery_kwh": 0.0,
+      "radiator_m2": 220.96881120597274,
+      "peak_radiator_m2": 315.66973029424673,
+      "mass_kg": 3521.729963029683,
+      "solar_nameplate_kw": 226.47058823529414,
+      "satellites": 799,
+      "satellites_same_gpu_count": 1146,
+      "total_solar_km2": 0.7238000000000001,
+      "total_radiator_km2": 0.17655408015357224,
+      "mass_t": 2813.8622404607167,
+      "initial_launches": 15,
+      "replacement_launches_per_year": 3.75,
+      "satellites_per_launch": 56,
+      "replacement_mass_t_y": 703.4655601151792,
+      "launch_carbon_mt": 0.0133125,
+      "manufacture_extra_mt": 0.006956483401727687,
+      "shared_hardware_mt": 0.014382,
+      "launch_price_parity_usd_kg": {
+        "Digital Gardens": 443.92700279500326,
+        "Campus IA": 276.38468897642537
+      },
+      "fleet_1m_replacement_launches_y": 4464.5,
+      "fleet_1m_mass_t_y": 880432.4907574208
+    },
+    "central": {
+      "heat_kw": 192.50000000000003,
+      "solar_m2": 905.8823529411766,
+      "battery_kwh": 0.0,
+      "radiator_m2": 220.96881120597274,
+      "peak_radiator_m2": 315.66973029424673,
+      "mass_kg": 3521.729963029683,
+      "solar_nameplate_kw": 226.47058823529414,
+      "satellites": 1417,
+      "satellites_same_gpu_count": 1146,
+      "total_solar_km2": 1.2836352941176472,
+      "total_radiator_km2": 0.3131128054788634,
+      "mass_t": 4990.29135761306,
+      "initial_launches": 34,
+      "replacement_launches_per_year": 8.5,
+      "satellites_per_launch": 42,
+      "replacement_mass_t_y": 1247.572839403265,
+      "launch_carbon_mt": 0.030175,
+      "manufacture_extra_mt": 0.012337092591048978,
+      "shared_hardware_mt": 0.025506,
+      "launch_price_parity_usd_kg": {
+        "Digital Gardens": -589.9280681628433,
+        "Campus IA": -684.3486228207979
+      },
+      "fleet_1m_replacement_launches_y": 5952.5,
+      "fleet_1m_mass_t_y": 880432.4907574208
+    },
+    "stress": {
+      "heat_kw": 192.50000000000003,
+      "solar_m2": 1447.863247863248,
+      "battery_kwh": 140.0690789473684,
+      "radiator_m2": 220.96881120597274,
+      "peak_radiator_m2": 315.66973029424673,
+      "mass_kg": 5268.495165061913,
+      "solar_nameplate_kw": 361.965811965812,
+      "satellites": 2307,
+      "satellites_same_gpu_count": 1146,
+      "total_solar_km2": 3.340220512820513,
+      "total_radiator_km2": 0.5097750474521792,
+      "mass_t": 12154.418345797832,
+      "initial_launches": 129,
+      "replacement_launches_per_year": 32.25,
+      "satellites_per_launch": 18,
+      "replacement_mass_t_y": 3038.604586449458,
+      "launch_carbon_mt": 0.1144875,
+      "manufacture_extra_mt": 0.03519756879674187,
+      "shared_hardware_mt": 0.041526,
+      "launch_price_parity_usd_kg": {
+        "Digital Gardens": -738.5852560083655,
+        "Campus IA": -777.3530747151871
+      },
+      "fleet_1m_replacement_launches_y": 13889.0,
+      "fleet_1m_mass_t_y": 1317123.7912654784
+    }
+  },
+  "latency": [
+    {
+      "altitude_km": 500,
+      "ground_space_legs": 2,
+      "optical_extra_round_trip_km": 0,
+      "ideal_rtt_ms": 3.335640951981521
+    },
+    {
+      "altitude_km": 500,
+      "ground_space_legs": 4,
+      "optical_extra_round_trip_km": 0,
+      "ideal_rtt_ms": 6.671281903963042
+    },
+    {
+      "altitude_km": 500,
+      "ground_space_legs": 2,
+      "optical_extra_round_trip_km": 1000,
+      "ideal_rtt_ms": 6.671281903963042
+    },
+    {
+      "altitude_km": 500,
+      "ground_space_legs": 4,
+      "optical_extra_round_trip_km": 1000,
+      "ideal_rtt_ms": 10.006922855944563
+    },
+    {
+      "altitude_km": 500,
+      "ground_space_legs": 2,
+      "optical_extra_round_trip_km": 5000,
+      "ideal_rtt_ms": 20.013845711889125
+    },
+    {
+      "altitude_km": 500,
+      "ground_space_legs": 4,
+      "optical_extra_round_trip_km": 5000,
+      "ideal_rtt_ms": 23.349486663870646
+    },
+    {
+      "altitude_km": 550,
+      "ground_space_legs": 2,
+      "optical_extra_round_trip_km": 0,
+      "ideal_rtt_ms": 3.669205047179673
+    },
+    {
+      "altitude_km": 550,
+      "ground_space_legs": 4,
+      "optical_extra_round_trip_km": 0,
+      "ideal_rtt_ms": 7.338410094359346
+    },
+    {
+      "altitude_km": 550,
+      "ground_space_legs": 2,
+      "optical_extra_round_trip_km": 1000,
+      "ideal_rtt_ms": 7.004845999161193
+    },
+    {
+      "altitude_km": 550,
+      "ground_space_legs": 4,
+      "optical_extra_round_trip_km": 1000,
+      "ideal_rtt_ms": 10.674051046340866
+    },
+    {
+      "altitude_km": 550,
+      "ground_space_legs": 2,
+      "optical_extra_round_trip_km": 5000,
+      "ideal_rtt_ms": 20.347409807087278
+    },
+    {
+      "altitude_km": 550,
+      "ground_space_legs": 4,
+      "optical_extra_round_trip_km": 5000,
+      "ideal_rtt_ms": 24.016614854266948
+    },
+    {
+      "altitude_km": 1002,
+      "ground_space_legs": 2,
+      "optical_extra_round_trip_km": 0,
+      "ideal_rtt_ms": 6.684624467770967
+    },
+    {
+      "altitude_km": 1002,
+      "ground_space_legs": 4,
+      "optical_extra_round_trip_km": 0,
+      "ideal_rtt_ms": 13.369248935541934
+    },
+    {
+      "altitude_km": 1002,
+      "ground_space_legs": 2,
+      "optical_extra_round_trip_km": 1000,
+      "ideal_rtt_ms": 10.020265419752489
+    },
+    {
+      "altitude_km": 1002,
+      "ground_space_legs": 4,
+      "optical_extra_round_trip_km": 1000,
+      "ideal_rtt_ms": 16.704889887523457
+    },
+    {
+      "altitude_km": 1002,
+      "ground_space_legs": 2,
+      "optical_extra_round_trip_km": 5000,
+      "ideal_rtt_ms": 23.36282922767857
+    },
+    {
+      "altitude_km": 1002,
+      "ground_space_legs": 4,
+      "optical_extra_round_trip_km": 5000,
+      "ideal_rtt_ms": 30.047453695449537
+    }
+  ],
+  "training": [
+    {
+      "optical_cut_tbps": 0.1,
+      "outer_steps": 10,
+      "sync_comm_s": 640.004,
+      "sync_efficiency": 0.0008307277761881364,
+      "sync_days": 96491.2991014707,
+      "outer_comm_s": 320.004,
+      "outer_no_overlap_efficiency": 0.0209787642458921,
+      "outer_ideal_overlap_efficiency": 0.021428303574776743,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 0.1,
+      "outer_steps": 100,
+      "sync_comm_s": 640.004,
+      "sync_efficiency": 0.0008307277761881364,
+      "sync_days": 96491.2991014707,
+      "outer_comm_s": 320.004,
+      "outer_no_overlap_efficiency": 0.17646877164499777,
+      "outer_ideal_overlap_efficiency": 0.21428303574776741,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 0.1,
+      "outer_steps": 1000,
+      "sync_comm_s": 640.004,
+      "sync_efficiency": 0.0008307277761881364,
+      "sync_days": 96491.2991014707,
+      "outer_comm_s": 320.004,
+      "outer_no_overlap_efficiency": 0.6818154700521077,
+      "outer_ideal_overlap_efficiency": 1,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 1,
+      "outer_steps": 10,
+      "sync_comm_s": 64.004,
+      "sync_efficiency": 0.008275874943836916,
+      "sync_days": 9685.743545915122,
+      "outer_comm_s": 32.004,
+      "outer_no_overlap_efficiency": 0.17645242401517494,
+      "outer_ideal_overlap_efficiency": 0.2142589319192244,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 1,
+      "outer_steps": 100,
+      "sync_comm_s": 64.004,
+      "sync_efficiency": 0.008275874943836916,
+      "sync_days": 9685.743545915122,
+      "outer_comm_s": 32.004,
+      "outer_no_overlap_efficiency": 0.6817910651280915,
+      "outer_ideal_overlap_efficiency": 1,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 1,
+      "outer_steps": 1000,
+      "sync_comm_s": 64.004,
+      "sync_efficiency": 0.008275874943836916,
+      "sync_days": 9685.743545915122,
+      "outer_comm_s": 32.004,
+      "outer_no_overlap_efficiency": 0.9554086880089043,
+      "outer_ideal_overlap_efficiency": 1,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 10,
+      "outer_steps": 10,
+      "sync_comm_s": 6.404,
+      "sync_efficiency": 0.07974428971778282,
+      "sync_days": 1005.1879903595654,
+      "outer_comm_s": 3.204,
+      "outer_no_overlap_efficiency": 0.6815471119441131,
+      "outer_ideal_overlap_efficiency": 1,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 10,
+      "outer_steps": 100,
+      "sync_comm_s": 6.404,
+      "sync_efficiency": 0.07974428971778282,
+      "sync_days": 1005.1879903595654,
+      "outer_comm_s": 3.204,
+      "outer_no_overlap_efficiency": 0.9553607681100577,
+      "outer_ideal_overlap_efficiency": 1,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 10,
+      "outer_steps": 1000,
+      "sync_comm_s": 6.404,
+      "sync_efficiency": 0.07974428971778282,
+      "sync_days": 1005.1879903595654,
+      "outer_comm_s": 3.204,
+      "outer_no_overlap_efficiency": 0.9953492307194634,
+      "outer_ideal_overlap_efficiency": 1,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 100,
+      "outer_steps": 10,
+      "sync_comm_s": 0.644,
+      "sync_efficiency": 0.584529855672957,
+      "sync_days": 137.13243480400985,
+      "outer_comm_s": 0.324,
+      "outer_no_overlap_efficiency": 0.95488183337312,
+      "outer_ideal_overlap_efficiency": 1,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 100,
+      "outer_steps": 100,
+      "sync_comm_s": 0.644,
+      "sync_efficiency": 0.584529855672957,
+      "sync_days": 137.13243480400985,
+      "outer_comm_s": 0.324,
+      "outer_no_overlap_efficiency": 0.9952972206325114,
+      "outer_ideal_overlap_efficiency": 1,
+      "ideal_days": 80.15800232406907
+    },
+    {
+      "optical_cut_tbps": 100,
+      "outer_steps": 1000,
+      "sync_comm_s": 0.644,
+      "sync_efficiency": 0.584529855672957,
+      "sync_days": 137.13243480400985,
+      "outer_comm_s": 0.324,
+      "outer_no_overlap_efficiency": 0.9995277231508113,
+      "outer_ideal_overlap_efficiency": 1,
+      "ideal_days": 80.15800232406907
+    }
+  ],
+  "reference_gpu_h": 552372886.7874,
+  "ground_hardware_cost_annual": 1499042382.1166239,
+  "community_program_increment_usd_per_gpu_h": 0.147136635157738,
+  "community_net_subsidy_usd_per_gpu_h": 0.44787160535621773,
+  "thermal_sun": {
+    "heat_kw": 192.50000000000003,
+    "solar_m2": 905.8823529411766,
+    "battery_kwh": 0.0,
+    "radiator_m2": 220.96881120597274,
+    "peak_radiator_m2": 315.66973029424673,
+    "mass_kg": 3521.729963029683,
+    "solar_nameplate_kw": 226.47058823529414
+  },
+  "thermal_eclipse": {
+    "heat_kw": 192.50000000000003,
+    "solar_m2": 1447.863247863248,
+    "battery_kwh": 140.0690789473684,
+    "radiator_m2": 220.96881120597274,
+    "peak_radiator_m2": 315.66973029424673,
+    "mass_kg": 5268.495165061913,
+    "solar_nameplate_kw": 361.965811965812
+  }
+}

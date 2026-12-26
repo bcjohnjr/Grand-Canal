@@ -1,0 +1,13 @@
+orbital_case,gca_case,orbital_t_per_trillion,credit_fraction_threshold
+optimistic,existing,16.946347772658747,0.5098709281874755
+optimistic,timber only,16.946347772658747,0.506455021814336
+optimistic,timber plus ideal storage,16.946347772658747,0.5008802626133723
+central,existing,39.453404818707185,0.05735654564445264
+central,timber only,39.453404818707185,0.053940639271313214
+central,timber plus ideal storage,39.453404818707185,0.04836588007034949
+stress,existing,204.36512004713043,0
+stress,timber only,204.36512004713043,0
+stress,timber plus ideal storage,204.36512004713043,0
+central clean grid,existing,39.21408666619979,0.06216814343760935
+central clean grid,timber only,39.21408666619979,0.05875223706446992
+central clean grid,timber plus ideal storage,39.21408666619979,0.0531774778635062
