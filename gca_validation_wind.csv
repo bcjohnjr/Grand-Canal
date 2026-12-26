@@ -1,0 +1,21 @@
+metric,value
+series,wind
+hours,113629
+first,2013-01-10 22:00:00
+last,2025-12-31 23:00:00
+r_hourly,0.890262603678034
+r_daily,0.93216834960244
+r_monthly,0.9324194601493178
+r_diurnal,0.8742441635435031
+r_month_of_year,0.983000728935842
+mean_cf_model,0.2495565599390962
+mean_cf_rte_proxy,0.29788412233271955
+speed_scale,1.2118812367904035
+calm_share_model,0.2380642265618812
+calm_share_rte,0.19446620140985135
+longest_calm_h_model,105
+longest_calm_h_rte,107
+share_hours_in_calms_ge24h_model,0.055205977347332104
+share_hours_in_calms_ge24h_rte,0.055232379058162966
+ramp_p99_model,0.16865544285893838
+ramp_p99_rte,0.17364846207661924

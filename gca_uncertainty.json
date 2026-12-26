@@ -1,0 +1,173 @@
+{
+ "monte_carlo": {
+  "balance_kt": {
+   "p5": -45.86172412337682,
+   "median": -36.16790162480146,
+   "p95": -27.260885094711835,
+   "prob_negative": 1.0
+  },
+  "balance_hw_kt": {
+   "p5": -18.818734123376814,
+   "median": -9.124911624801452,
+   "p95": -0.21789509471183413,
+   "prob_negative": 0.9522
+  },
+  "balance_market_kt": {
+   "p5": -37.7760170463597,
+   "median": -25.330465863032103,
+   "p95": -12.605987967391037,
+   "prob_negative": 1.0
+  },
+  "balance_market_hw_kt": {
+   "p5": -10.733027046359693,
+   "median": 1.712524136967899,
+   "p95": 14.437002032608966,
+   "prob_negative": 0.419
+  },
+  "avoided_kt": {
+   "p5": 99.72404803317076,
+   "median": 106.665312379297,
+   "p95": 114.23123020838135,
+   "prob_negative": 0.0
+  },
+  "n": 5000,
+  "hardware_kt": 27.042990000000003,
+  "distributions": "enteric reduction triangular(10%, 20%, 35%); gas leakage uniform(1%, 2.3%); end-use heat delivery uniform(80%, 100%) of modelled; infrastructure burden triangular(0.5, 1, 1.5) x central; export allocation uniform(0, 1) x full allocation; grid intensity of imports uniform(29 g/kWh, RTE 2025 factor, to 54.7 g/kWh, 2012-2025 mean); second set adds market-food displacement uniform(50%, 100%) and renewable-diesel additionality uniform(50%, 100%)"
+ },
+ "comparator_utilisation": [
+  {
+   "campus_mean_load": 0.85,
+   "campus_t_per_trillion": 43.154370743960044,
+   "network_t_per_trillion": 40.87142440579872,
+   "campus_eur_per_trillion": 839915.1188772004,
+   "network_eur_per_trillion": 899028.436323723,
+   "network_premium_pct": 7.038010879664314
+  },
+  {
+   "campus_mean_load": 0.9,
+   "campus_t_per_trillion": 42.39581106166918,
+   "network_t_per_trillion": 40.87142440579872,
+   "campus_eur_per_trillion": 801689.345996891,
+   "network_eur_per_trillion": 899028.436323723,
+   "network_premium_pct": 12.14174677671338
+  },
+  {
+   "campus_mean_load": 0.95,
+   "campus_t_per_trillion": 41.717099766987886,
+   "network_t_per_trillion": 40.87142440579872,
+   "campus_eur_per_trillion": 767487.3386829301,
+   "network_eur_per_trillion": 899028.436323723,
+   "network_premium_pct": 17.139187972342064
+  }
+ ],
+ "canal_ensemble": {
+  "cases": 240,
+  "years": 16,
+  "peak_rejection_mw": 72.84463827153729,
+  "cases_with_day_ge_28": 0,
+  "cases_with_permitted_below_peak": 0,
+  "worst_min_permitted_mw": 80.75759999999826,
+  "worst_case": {
+   "year": 2018,
+   "summer_bias_c": 1.6,
+   "flow_case": "Basel minimum NM7Q, 1921 (318 m3/s)"
+  },
+  "max_t_c": 27.860000000000003,
+  "by_bias": {
+   "0.0": {
+    "max_t_c": 26.26,
+    "years_with_day_ge_28": 0,
+    "min_permitted_mw": 173.052
+   },
+   "0.4": {
+    "max_t_c": 26.66,
+    "years_with_day_ge_28": 0,
+    "min_permitted_mw": 173.052
+   },
+   "0.8": {
+    "max_t_c": 27.060000000000002,
+    "years_with_day_ge_28": 0,
+    "min_permitted_mw": 173.052
+   },
+   "1.2": {
+    "max_t_c": 27.46,
+    "years_with_day_ge_28": 0,
+    "min_permitted_mw": 173.052
+   },
+   "1.6": {
+    "max_t_c": 27.860000000000003,
+    "years_with_day_ge_28": 0,
+    "min_permitted_mw": 80.75759999999826
+   }
+  }
+ },
+ "economics_sensitivity": [
+  {
+   "case": "central",
+   "deficit_eur_m": 224.90193778247377,
+   "deficit_eur_per_resident": 6599.428908784699,
+   "eur_per_t": 1239.2863339177304
+  },
+  {
+   "case": "discount rate 4%",
+   "deficit_eur_m": 138.7879868717647,
+   "deficit_eur_per_resident": 4072.5369544811965,
+   "eur_per_t": 785.2711980165227
+  },
+  {
+   "case": "discount rate 10%",
+   "deficit_eur_m": 321.0490678124113,
+   "deficit_eur_per_resident": 9420.730297614698,
+   "eur_per_t": 1746.5997277030192
+  },
+  {
+   "case": "lease \u20ac89/kW-month",
+   "deficit_eur_m": 274.9240422642919,
+   "deficit_eur_per_resident": 8067.2567347719105,
+   "eur_per_t": 1239.2863339177304
+  },
+  {
+   "case": "lease \u20ac177/kW-month",
+   "deficit_eur_m": 124.85772881883744,
+   "deficit_eur_per_resident": 3663.7732568102774,
+   "eur_per_t": 1239.2863339177304
+  },
+  {
+   "case": "lease \u20ac164/kW-month",
+   "deficit_eur_m": 147.944853964292,
+   "deficit_eur_per_resident": 4341.23225341976,
+   "eur_per_t": 1239.2863339177304
+  },
+  {
+   "case": "occupancy 70%",
+   "deficit_eur_m": 269.3660306552011,
+   "deficit_eur_per_resident": 7904.164754106666,
+   "eur_per_t": 1239.2863339177304
+  },
+  {
+   "case": "occupancy 100%",
+   "deficit_eur_m": 202.66989134611015,
+   "deficit_eur_per_resident": 5947.060986123716,
+   "eur_per_t": 1239.2863339177304
+  },
+  {
+   "case": "capital cost -30%",
+   "deficit_eur_m": 124.76501944442293,
+   "deficit_eur_per_resident": 3661.052831492207,
+   "eur_per_t": 703.1139869585658
+  },
+  {
+   "case": "capital cost +30%",
+   "deficit_eur_m": 325.0388561205246,
+   "deficit_eur_per_resident": 9537.804986077192,
+   "eur_per_t": 1775.458680876895
+  }
+ ],
+ "heat_balance": {
+  "recovered_gwh": 1006.2654705,
+  "delivered_gwh": 531.3982607813165,
+  "end_use_gwh": 483.0893279830149,
+  "distribution_loss_gwh": 48.30893279830151,
+  "rejected_gwh": 474.6776193125819
+ }
+}

@@ -1,0 +1,5 @@
+case,wind_gw,pv_gw,battery_gwh,annual_cost_musd,cost_change_pct,carbon_mt,feasible
+ERA5 calibrated to 25% CF (central),0.5,0.6,0.8,193.0180979851465,0.0,0.06654100347133102,True
+ERA5 calibrated to 22% CF,0.4,0.8,0.8,205.35319364317277,6.3906420106654815,0.07816535472846421,True
+ERA5 scaled to 18% CF,0.4,0.8,1.2,223.74812830348566,15.920802577126182,0.07906367522854532,True
+"RTE Grand Est observed wind shape, capped, scaled to 25% CF",0.5,0.6,0.8,191.7948482593069,-0.6337487202540903,0.06583552896596112,True

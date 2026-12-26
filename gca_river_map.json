@@ -1,0 +1,49 @@
+{
+ "_note": "Receiving water for every node: the Grand Canal d'Alsace (Rhine), which carries most of the Rhine flow past the communes. Flow: Hub'Eau A040000101 (Rhine at Breisach, observed 2024-2025; other days day-of-year climatology). Temperature: ERA5-based reconstruction calibrated to EDF's monthly after-mixing temperatures at Fessenheim. Limits after ASN decision 2018-DC-0638: daily mean <= 28 C after mixing and <= 3 C heating; GCA uses 10% of the heating limit.",
+ "segments": [
+  {
+   "name": "Grand Canal d'Alsace (Kembs-Vogelgrun-Marckolsheim)",
+   "system": "Rhine",
+   "nodes": [
+    "Algolsheim",
+    "Appenwihr",
+    "Artzenheim",
+    "Balgau",
+    "Baltzenheim",
+    "Biesheim",
+    "Blodelsheim",
+    "Dessenheim",
+    "Durrenentzen",
+    "Fessenheim",
+    "Geiswasser",
+    "Heiteren",
+    "Hettenschlag",
+    "Hirtzfelden",
+    "Kunheim",
+    "Logelheim",
+    "Munchhouse",
+    "Nambsheim",
+    "Neuf-Brisach",
+    "Obersaasheim",
+    "Roggenhouse",
+    "Rumersheim-le-Haut",
+    "Rustenhart",
+    "Urschenheim",
+    "Vogelgrun",
+    "Volgelsheim",
+    "Weckolsheim",
+    "Widensolen",
+    "Wolfgantzen"
+   ],
+   "flow": [
+    "rhine"
+   ],
+   "temp": [
+    "gca"
+   ],
+   "criterion_c": 28.0,
+   "increment": "ASN 3C",
+   "rule": "ASN 2018-DC-0638: <=28 C daily mean after mixing; heating <= 3 C (GCA share 10%)"
+  }
+ ]
+}

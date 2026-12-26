@@ -1,0 +1,30 @@
+community,insee,population,it_mw,facility_mw,surface_ha,lat,lon,era5_point,receiving_water,km_to_receiving_water,return_pipe_km,zone
+Algolsheim,68001,1112,5.115,5.88,722.9,48.0043,7.5513,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),1.78,1.28,Rhine bank
+Appenwihr,68008,586,2.696,3.098,772.0,48.026,7.4522,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),9.3,8.8,Ried / Brisach
+Artzenheim,68009,857,3.942,4.531,967.03,48.1155,7.5452,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),2.51,2.01,Rhine bank
+Balgau,68016,947,4.356,5.007,949.69,47.9298,7.5331,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),2.48,1.98,Rhine bank
+Baltzenheim,68019,581,2.673,3.072,647.94,48.0973,7.5487,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),2.22,1.72,Rhine bank
+Biesheim,68036,2499,11.495,13.213,1648.98,48.0471,7.5395,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),2.83,2.33,Rhine bank
+Blodelsheim,68041,1971,9.067,10.421,2048.41,47.8815,7.5326,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),1.86,1.36,Rhine bank
+Dessenheim,68069,1442,6.633,7.624,1911.12,47.9714,7.4832,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),6.57,6.07,Ried / Brisach
+Durrenentzen,68076,1062,4.885,5.615,623.09,48.093,7.5071,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),5.31,4.81,Ried / Brisach
+Fessenheim,68091,2345,10.787,12.399,1857.83,47.9094,7.5305,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),2.48,1.98,Rhine bank
+Geiswasser,68104,341,1.569,1.803,812.86,47.9748,7.6022,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),2.27,1.77,Rhine bank
+Heiteren,68130,1069,4.917,5.652,2243.63,47.9615,7.5473,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),1.71,1.21,Rhine bank
+Hettenschlag,68136,357,1.642,1.888,769.2,48.0073,7.4572,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),8.81,8.31,Ried / Brisach
+Hirtzfelden,68140,1259,5.791,6.657,2208.36,47.9093,7.4481,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),8.63,8.13,Hardt plain
+Kunheim,68172,1822,8.381,9.634,1177.16,48.0776,7.5444,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),2.51,2.01,Rhine bank
+Logelheim,68189,950,4.37,5.023,434.58,48.0221,7.419,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),11.77,11.27,Ried / Brisach
+Munchhouse,68225,1518,6.983,8.026,2407.75,47.8548,7.4467,cell_47p75_7p50,Grand Canal d'Alsace (Rhine),7.73,7.23,Hardt plain
+Nambsheim,68230,576,2.65,3.046,1007.74,47.9419,7.563,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),0.36,0.0,Rhine bank
+Neuf-Brisach,68231,1895,8.717,10.02,127.4,48.0176,7.5277,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),3.65,3.15,Ried / Brisach
+Obersaasheim,68246,1060,4.876,5.605,1290.52,47.9837,7.5553,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),1.3,0.8,Rhine bank
+Roggenhouse,68281,458,2.107,2.422,661.27,47.8817,7.4721,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),6.38,5.88,Hardt plain
+Rumersheim-le-Haut,68291,1068,4.913,5.647,1670.84,47.8538,7.5166,cell_47p75_7p50,Grand Canal d'Alsace (Rhine),2.49,1.99,Rhine bank
+Rustenhart,68290,1001,4.605,5.293,1215.19,47.9402,7.4806,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),6.49,5.99,Hardt plain
+Urschenheim,68345,808,3.717,4.272,639.71,48.0808,7.4925,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),6.37,5.87,Ried / Brisach
+Vogelgrun,68351,628,2.889,3.32,498.09,48.0119,7.5865,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),0.78,0.28,Rhine bank
+Volgelsheim,68352,2720,12.512,14.382,872.74,48.0252,7.5443,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),2.44,1.94,Rhine bank
+Weckolsheim,68360,742,3.413,3.923,695.77,48.0037,7.4915,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),6.23,5.73,Ried / Brisach
+Widensolen,68367,1215,5.589,6.424,1066.04,48.0583,7.4832,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),7.04,6.54,Ried / Brisach
+Wolfgantzen,68379,1190,5.474,6.292,936.51,48.0291,7.4953,cell_48p00_7p50,Grand Canal d'Alsace (Rhine),6.1,5.6,Ried / Brisach

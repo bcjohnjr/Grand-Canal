@@ -1,0 +1,8 @@
+month,t_mean_c,t_min_c,t_max_c,source,model_mean,model_max,model_min
+2024-07,20.8,17.7,24.1,https://edf.fr/sites/groupe/files/2024-08/Donn%C3%A9es_Enviro_FR_Fessenheim_JUILLET_2024.pdf,21.27,22.75,19.9
+2024-08,23.4,22.0,25.3,https://edf.fr/sites/groupe/files/2024-09/Donn%C3%A9es_Enviro_FR_Fessenheim_AOUT_2024.pdf,23.01,24.02,22.05
+2024-09,19.4,15.3,24.5,https://edf.fr/sites/groupe/files/2024-11/Donn%C3%A9es_Enviro_FR_Fessenheim_SEPTEMBRE_2024.pdf,19.5,23.13,16.59
+2025-01,5.8,4.7,7.1,https://www.edf.fr/sites/groupe/files/2025-02/Donn%C3%A9es_Enviro_FR_Fessenheim_JANVIER_2025.pdf,5.72,7.24,4.29
+2025-07,22.6,18.9,26.3,https://www.edf.fr/sites/groupe/files/2025-08/Donn%C3%A9es_Enviro_FR_Fessenheim_JUILLET_2025.pdf,22.57,24.74,20.62
+2025-08,21.8,18.9,24.6,https://www.edf.fr/sites/groupe/files/2025-09/Donn%C3%A9es_Enviro_FR_Fessenheim_AOUT_2025.pdf,21.62,23.38,20.13
+2025-09,18.7,16.1,20.8,https://www.edf.fr/sites/groupe/files/2025-10/Donn%C3%A9es_Enviro_FR_Fessenheim_SEPTEMBRE_2025.pdf,18.81,20.64,16.05
